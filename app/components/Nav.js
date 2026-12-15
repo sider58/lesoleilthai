@@ -48,7 +48,7 @@ const Nav = () => {
             rounded-full border-2 border-gold bg-card px-4 py-1
             transition-colors hover:text-gold-light
           "
-          href="https://wa.me/33988561479"
+          href="https://wa.me/33762541479"
         >
           Prendre RDV
         </a>
