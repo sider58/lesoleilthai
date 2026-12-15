@@ -154,7 +154,7 @@ const Nav = () => {
             "
           >
             <a className="py-1" href="#massages" onClick={closeMenu}>Massages</a>
-            <a className="py-1" href="https://wa.me/33988561479" onClick={closeMenu}>Prendre RDV</a>
+            <a className="py-1" href="https://wa.me/33762541479" onClick={closeMenu}>Prendre RDV</a>
             <a className="py-1" href="#a-propos" onClick={closeMenu}>A propos</a>
           </nav>
           <Decoration
